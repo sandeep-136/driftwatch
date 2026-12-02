@@ -1,0 +1,63 @@
+{
+ "strength": 1.0,
+ "seeds": [
+  1,
+  30
+ ],
+ "by_scenario": {
+  "stable": {
+   "name": "No drift (control)",
+   "runs": 30,
+   "true_hits": 0,
+   "missed": 0,
+   "false_alarms": 2,
+   "runs_with_false_alarm": 2,
+   "recall": null
+  },
+  "income_shift": {
+   "name": "Income level shifts up",
+   "runs": 30,
+   "true_hits": 30,
+   "missed": 0,
+   "false_alarms": 2,
+   "runs_with_false_alarm": 2,
+   "recall": 1.0
+  },
+  "mix_change": {
+   "name": "Channel mix changes",
+   "runs": 30,
+   "true_hits": 30,
+   "missed": 0,
+   "false_alarms": 2,
+   "runs_with_false_alarm": 2,
+   "recall": 1.0
+  },
+  "multi": {
+   "name": "Several features drift",
+   "runs": 30,
+   "true_hits": 90,
+   "missed": 0,
+   "false_alarms": 0,
+   "runs_with_false_alarm": 0,
+   "recall": 1.0
+  }
+ },
+ "sensitivity": [
+  {
+   "strength": 0.15,
+   "recall": 0.513
+  },
+  {
+   "strength": 0.3,
+   "recall": 0.853
+  },
+  {
+   "strength": 0.5,
+   "recall": 0.967
+  },
+  {
+   "strength": 1.0,
+   "recall": 1.0
+  }
+ ]
+}
