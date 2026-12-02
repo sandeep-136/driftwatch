@@ -2,7 +2,7 @@
 
 Data-drift detection on tabular features: compare a reference sample (training time) with a current sample, feature by feature, and check the verdict against drift that was injected on purpose.
 
-Live demo: https://driftwatch.onrender.com (free hosting: the first load after idle can take up to a minute)
+Live demo: https://driftwatch-dl0f.onrender.com (free hosting: the first load after idle can take up to a minute)
 
 A project by Sandeep Sagar
 
