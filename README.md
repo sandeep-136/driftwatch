@@ -6,6 +6,11 @@ Live demo: https://driftwatch.onrender.com (free hosting: the first load after i
 
 A project by Sandeep Sagar
 
+<p>
+  <img src="docs/mobile-summary.png" alt="DriftWatch on a phone: scenario chips, strength slider and drift summary" width="300">
+  <img src="docs/mobile-multi.png" alt="DriftWatch with several features drifting" width="300">
+</p>
+
 ## What it does
 
 - Generates fictional loan-application data (age, income, credit utilization, region, channel) in four scenarios: no drift (control), income level shifts, channel mix changes, several features drift. A strength slider scales the injected shift.
